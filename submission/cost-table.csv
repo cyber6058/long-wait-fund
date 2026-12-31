@@ -1,0 +1,11 @@
+item,low,middle,benchmark_rate,basis
+monthly visitors,1000,1000,1000,unit required by the rules
+visitors who give,0.4%,0.8%,1.6%,1.6% is the all-visitor rate in M+R Benchmarks 2026 (https://mrbenchmarks.com/website-performance); others are a quarter and half of it
+average gift (RM),20,30,30,assumption
+raised (RM),80,240,480,visitors x rate x gift
+gateway fee (RM),5,10,20,RM1.25 per FPX transfer on Billplz Basic as quoted by a competitor (https://hitpayapp.com/hitpay-vs-billplz); confirm with Billplz
+inference (RM),0,0,0,runs in the browser
+static hosting (RM),0,0,0,"about 250 KB per first visit, under 1 GB a month at 3 uncached visits each"
+reaches rescuers (RM),75,230,460,raised minus fee
+live ledger server (RM),25,25,25,"allowance for the whole service, not per 1,000 visitors; not needed by the demo"
+sponsor match (RM),not counted,not counted,not counted,upside only

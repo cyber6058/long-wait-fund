@@ -1,0 +1,17 @@
+# Nothing is published unless it is listed here. Competition data must never be added.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/site/
+!/src/
+!/tests/
+!/notebook/
+!/submission/
+!/data/
+/data/*
+!/data/austin_episodes.csv.gz
+!/data/README.md
+__pycache__/
+.ipynb_checkpoints/
