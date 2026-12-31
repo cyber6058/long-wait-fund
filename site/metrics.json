@@ -5,31 +5,31 @@
    "AUC, waits over 30 days": 0.5,
    "neg. log-likelihood": 3.604,
    "long waits among top fifth, %": 49.73,
-   "forecast %": 50.21,
+   "forecast %": 49.996,
    "actual %": 49.73
   },
   {
    "method": "species and age table",
-   "AUC, waits over 30 days": 0.597,
-   "neg. log-likelihood": 3.577,
-   "long waits among top fifth, %": 60.841,
-   "forecast %": 49.9,
+   "AUC, waits over 30 days": 0.6,
+   "neg. log-likelihood": 3.576,
+   "long waits among top fifth, %": 61.141,
+   "forecast %": 49.752,
    "actual %": 49.73
   },
   {
    "method": "linear",
-   "AUC, waits over 30 days": 0.671,
-   "neg. log-likelihood": 3.538,
-   "long waits among top fifth, %": 72.148,
-   "forecast %": 50.535,
+   "AUC, waits over 30 days": 0.67,
+   "neg. log-likelihood": 3.537,
+   "long waits among top fifth, %": 72.648,
+   "forecast %": 50.343,
    "actual %": 49.73
   },
   {
    "method": "boosted trees",
    "AUC, waits over 30 days": 0.688,
    "neg. log-likelihood": 3.509,
-   "long waits among top fifth, %": 74.917,
-   "forecast %": 50.146,
+   "long waits among top fifth, %": 74.85,
+   "forecast %": 49.878,
    "actual %": 49.73
   }
  ],
@@ -41,37 +41,37 @@
   },
   {
    "method": "average curve",
-   "bill error, %": 35.2,
-   "bias, %": 3.4
+   "bill error, %": 35.1,
+   "bias, %": 3.0
   },
   {
    "method": "species and age table",
-   "bill error, %": 32.8,
-   "bias, %": 1.6
+   "bill error, %": 32.6,
+   "bias, %": 1.5
   },
   {
    "method": "linear",
-   "bill error, %": 30.4,
-   "bias, %": 6.5
+   "bill error, %": 30.1,
+   "bias, %": 5.9
   },
   {
    "method": "boosted trees",
-   "bill error, %": 28.7,
-   "bias, %": 4.7
+   "bill error, %": 28.4,
+   "bias, %": 4.0
   }
  ],
  "pf_bill_ci": {
   "average curve": [
-   -8.4,
-   -4.5
+   -8.7,
+   -4.6
   ],
   "species and age table": [
-   -5.8,
+   -5.9,
    -2.3
   ],
   "linear": [
-   -2.4,
-   -0.9
+   -2.5,
+   -0.8
   ]
  },
  "pf_rescuers": 507,
@@ -79,14 +79,14 @@
   "table": [
    {
     "method": "average curve",
-    "bill error without track record, %": 34.3,
+    "bill error without track record, %": 34.1,
     "with track record, %": 24.5,
     "prior chosen": 1.0
    },
    {
     "method": "boosted trees",
-    "bill error without track record, %": 26.7,
-    "with track record, %": 23.4,
+    "bill error without track record, %": 26.1,
+    "with track record, %": 23.6,
     "prior chosen": 2.0
    },
    {
@@ -97,14 +97,14 @@
    }
   ],
   "ci": [
-   -6.1,
-   -0.0
+   -5.6,
+   1.4
   ],
   "rescuers": 200,
   "prior": 2,
-  "k": 1.3083267374511856,
-  "k0": 1.6086134148611397,
-  "coverage": 80.56537102473497
+  "k": 1.3361905654738218,
+  "k0": 1.6116380859134323,
+  "coverage": 77.73851590106007
  },
  "dates": [
   {
@@ -261,53 +261,53 @@
  ],
  "reliability": [
   {
-   "forecast": 0.2485,
-   "actual": 0.2601,
-   "n": 1503
-  },
-  {
-   "forecast": 0.3244,
-   "actual": 0.3102,
-   "n": 1496
-  },
-  {
-   "forecast": 0.373,
-   "actual": 0.3749,
-   "n": 1499
-  },
-  {
-   "forecast": 0.4184,
-   "actual": 0.4043,
-   "n": 1499
-  },
-  {
-   "forecast": 0.4621,
-   "actual": 0.4567,
+   "forecast": 0.2492,
+   "actual": 0.27,
    "n": 1500
   },
   {
-   "forecast": 0.5101,
-   "actual": 0.4903,
+   "forecast": 0.3221,
+   "actual": 0.3098,
+   "n": 1501
+  },
+  {
+   "forecast": 0.371,
+   "actual": 0.3654,
+   "n": 1497
+  },
+  {
+   "forecast": 0.4164,
+   "actual": 0.3729,
    "n": 1499
   },
   {
-   "forecast": 0.5681,
-   "actual": 0.5584,
+   "forecast": 0.4594,
+   "actual": 0.471,
+   "n": 1501
+  },
+  {
+   "forecast": 0.5048,
+   "actual": 0.5027,
+   "n": 1498
+  },
+  {
+   "forecast": 0.5625,
+   "actual": 0.5717,
    "n": 1499
   },
   {
-   "forecast": 0.6306,
-   "actual": 0.6204,
+   "forecast": 0.6274,
+   "actual": 0.6131,
    "n": 1499
   },
   {
-   "forecast": 0.6986,
-   "actual": 0.7038,
+   "forecast": 0.696,
+   "actual": 0.7058,
    "n": 1499
   },
   {
-   "forecast": 0.7809,
-   "actual": 0.794,
+   "forecast": 0.7792,
+   "actual": 0.7907,
    "n": 1500
   }
  ],
@@ -316,17 +316,17 @@
    "group": "dogs",
    "listings": 8132.0,
    "actual days in first 90": 47.21,
-   "forecast": 46.35,
-   "bias, days": -0.86,
-   "mean abs error, days": 27.99,
+   "forecast": 46.1,
+   "bias, days": -1.11,
+   "mean abs error, days": 27.97,
    "AUC": 0.69
   },
   {
    "group": "cats",
    "listings": 6861.0,
    "actual days in first 90": 41.37,
-   "forecast": 41.56,
-   "bias, days": 0.19,
+   "forecast": 41.48,
+   "bias, days": 0.11,
    "mean abs error, days": 28.91,
    "AUC": 0.68
   },
@@ -334,104 +334,104 @@
    "group": "under 3 months",
    "listings": 5986.0,
    "actual days in first 90": 35.91,
-   "forecast": 35.74,
-   "bias, days": -0.17,
-   "mean abs error, days": 26.99,
+   "forecast": 35.57,
+   "bias, days": -0.34,
+   "mean abs error, days": 26.94,
    "AUC": 0.63
   },
   {
    "group": "3 to 11 months",
    "listings": 5258.0,
    "actual days in first 90": 47.94,
-   "forecast": 47.37,
-   "bias, days": -0.57,
-   "mean abs error, days": 29.54,
+   "forecast": 47.35,
+   "bias, days": -0.59,
+   "mean abs error, days": 29.55,
    "AUC": 0.66
   },
   {
    "group": "1 to 5 years",
    "listings": 3357.0,
    "actual days in first 90": 53.87,
-   "forecast": 53.57,
-   "bias, days": -0.3,
-   "mean abs error, days": 29.3,
+   "forecast": 53.21,
+   "bias, days": -0.65,
+   "mean abs error, days": 29.31,
    "AUC": 0.7
   },
   {
    "group": "over 5 years",
    "listings": 392.0,
    "actual days in first 90": 50.67,
-   "forecast": 49.01,
-   "bias, days": -1.66,
-   "mean abs error, days": 27.5,
-   "AUC": 0.71
+   "forecast": 48.3,
+   "bias, days": -2.38,
+   "mean abs error, days": 27.55,
+   "AUC": 0.7
   },
   {
    "group": "sick or injured",
    "listings": 515.0,
    "actual days in first 90": 50.19,
-   "forecast": 48.11,
-   "bias, days": -2.08,
-   "mean abs error, days": 29.09,
+   "forecast": 48.02,
+   "bias, days": -2.16,
+   "mean abs error, days": 29.02,
    "AUC": 0.71
   },
   {
    "group": "no photo",
    "listings": 341.0,
    "actual days in first 90": 64.79,
-   "forecast": 63.19,
-   "bias, days": -1.6,
-   "mean abs error, days": 30.88,
-   "AUC": 0.62
+   "forecast": 63.55,
+   "bias, days": -1.24,
+   "mean abs error, days": 30.53,
+   "AUC": 0.63
   },
   {
    "group": "groups of animals",
    "listings": 3428.0,
    "actual days in first 90": 47.64,
-   "forecast": 46.88,
-   "bias, days": -0.76,
-   "mean abs error, days": 29.56,
-   "AUC": 0.68
+   "forecast": 46.46,
+   "bias, days": -1.19,
+   "mean abs error, days": 29.62,
+   "AUC": 0.67
   },
   {
    "group": "rescuer's only listing",
    "listings": 3783.0,
    "actual days in first 90": 53.08,
-   "forecast": 47.09,
-   "bias, days": -5.99,
-   "mean abs error, days": 31.63,
+   "forecast": 46.83,
+   "bias, days": -6.25,
+   "mean abs error, days": 31.65,
    "AUC": 0.68
   },
   {
    "group": "rescuer with 50+",
    "listings": 2532.0,
    "actual days in first 90": 40.31,
-   "forecast": 42.05,
-   "bias, days": 1.74,
-   "mean abs error, days": 24.12,
+   "forecast": 41.82,
+   "bias, days": 1.5,
+   "mean abs error, days": 24.18,
    "AUC": 0.66
   }
  ],
  "gaming": [
   {
    "claim": "say it is sick",
-   "average change, days of 90": 2.7,
-   "95th percentile, days": 5.5
+   "average change, days of 90": 2.9,
+   "95th percentile, days": 6.2
   },
   {
    "claim": "say it is unsterilised",
    "average change, days of 90": -6.1,
-   "95th percentile, days": -2.4
+   "95th percentile, days": -2.1
   },
   {
    "claim": "say it is 10 years old",
-   "average change, days of 90": 13.6,
-   "95th percentile, days": 30.2
+   "average change, days of 90": 14.0,
+   "95th percentile, days": 31.0
   },
   {
    "claim": "say there are no photos",
-   "average change, days of 90": 21.7,
-   "95th percentile, days": 34.1
+   "average change, days of 90": 22.1,
+   "95th percentile, days": 34.9
   }
  ],
  "money": [
@@ -478,7 +478,7 @@
   "stays": 163325,
   "test_stays": 24750,
   "date_forecasts": 956,
-  "trees": 515,
-  "model_kb": 87
+  "trees": 623,
+  "model_kb": 105
  }
 }

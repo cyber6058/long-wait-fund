@@ -19,7 +19,7 @@ Gifts pay for the days after that date. The longest expected wait is fed first.
 3. **When an animal goes home**, its unused days move to the next longest wait. No gift is stuck on an animal that no longer needs it.
 4. **PetFinder.my** sees every rescuer in order of who runs out first, controls the sponsor match, and reviews gifts on hold.
 
-Everything can be tried with new inputs at [cyber6058.github.io/long-wait-fund](https://cyber6058.github.io/long-wait-fund/) ([code](https://github.com/cyber6058/long-wait-fund)). This is a contest entry, not an official PetFinder.my service. All animals in the demo are invented, and their portraits are drawn from their listing fields.
+Everything can be tried with new inputs at [cyber6058.github.io/long-wait-fund](https://cyber6058.github.io/long-wait-fund/) ([code](https://github.com/cyber6058/long-wait-fund), [notebook](https://www.kaggle.com/code/cyber6058/the-long-wait-fund)). This is a contest entry, not an official PetFinder.my service. All animals in the demo are invented, and their portraits are drawn from their listing fields.
 
 ## Who pays, and how money moves
 
@@ -37,21 +37,21 @@ In a live version a licensed payment company takes the payment (online banking, 
 
 `AdoptionSpeed` is a waiting time in bands, and its last band means "not adopted when we stopped looking". We treat it as a survival problem. The wait is cut into periods, each with its own daily chance of adoption, learned by gradient-boosted trees from 13 listing fields a rescuer can type in. Animals still waiting count as exactly that.
 
-From the curves we get the chance each animal still needs food on each future day, the expected bill, its spread, and the date cash runs out. The website runs the same trees in the browser. JavaScript and Python agree to within 0.003 care-days on 200 random test animals.
+From the curves we get the chance each animal still needs food on each future day, the expected bill, its spread, and the date cash runs out. The website runs the same trees in the browser. JavaScript and Python agree to within 0.004 care-days on 200 random test animals.
 
 **Validation is by rescuer:** five folds, and no rescuer appears in both training and test. Data: 14,993 PetFinder.my listings from 5,595 rescuers.
 
 | Method | AUC, waits over 30 days | 90-day food bill error, 507 real rescuers |
 |---|---|---|
 | Assume everyone stays | – | 109% |
-| Average waiting curve | 0.50 | 35.2% |
-| Table by species and age | 0.60 | 32.8% |
-| Linear model, same fields | 0.67 | 30.4% |
-| **Boosted trees** | **0.69** | **28.7%** |
+| Average waiting curve | 0.50 | 35.1% |
+| Table by species and age | 0.60 | 32.6% |
+| Linear model, same fields | 0.67 | 30.1% |
+| **Boosted trees** | **0.69** | **28.4%** |
 
-The trees beat the average curve by 4.5 to 8.4 points and the linear model by 0.9 to 2.4 (95% intervals over rescuers).
+The trees beat the average curve by 4.6 to 8.7 points and the linear model by 0.8 to 2.5 (95% intervals over rescuers).
 
-**Rescuers differ.** Some rehome much faster than others with similar animals, so we ask how many left in the last 90 days. On 200 rescuers with at least ten listings, forecasting one half from the other half's record, this cut bill error from 26.7% to 23.4% (95% interval for the change: −6.1 to 0.0 points). Our first version of this test showed twice the gain. It had put litter mates on both sides, so we fixed it and report the smaller number.
+**Rescuers differ.** Some rehome much faster than others with similar animals, so we ask how many left in the last 90 days. On 200 rescuers with at least ten listings, forecasting one half from the other half's record, bill error went from 26.1% to 23.6%. The 95% interval for that change runs from −5.6 to +1.4 points, so it may be chance, and the two boxes on the form are optional. Our first version of this test showed a much larger gain. It had put litter mates on both sides, so we fixed it and report the smaller number.
 
 **Dates.** PetFinder.my's data has no calendar, so we tested run-out dates on 163,325 public-domain stays at Austin's city shelter: trained to June 2021, tested on July 2022 to May 2025. For rescuers whose animals are alike, 70% of dates landed within seven days, against 61% for an average curve and 40% for assuming everyone stays. For a mixed group, the average curve does as well as our trees (72%).
 
@@ -75,7 +75,7 @@ The trees beat the average curve by 4.5 to 8.4 points and the linear model by 0.
 | Static hosting | RM 0 | RM 0 | RM 0 |
 | **Reaches rescuers** | **RM 75** | **RM 230** | **RM 460** |
 
-These are estimates; no real gift has been taken. The 1.6% comes from M+R Benchmarks 2026, mostly large US nonprofits, so we plan on half. Sponsor matching is not counted. The whole site is about 250 KB and the model 87 KB, which free static hosting covers well beyond this traffic. A live gift ledger would need a small server; we allow a flat RM 25 a month for it in total, not per 1,000 visitors.
+These are estimates; no real gift has been taken. The 1.6% comes from M+R Benchmarks 2026, mostly large US nonprofits, so we plan on half. Sponsor matching is not counted. The whole site is about 270 KB and the model 105 KB, which free static hosting covers well beyond this traffic. A live gift ledger would need a small server; we allow a flat RM 25 a month for it in total, not per 1,000 visitors.
 
 ## Limits
 
@@ -83,6 +83,6 @@ The listings are historical and adoption pace may have changed. The forecast cov
 
 ## Running it
 
-Copy the static files to any host. To retrain on fresh listings, attach a new `train.csv` and run the notebook, which takes under a minute on a laptop and writes the model file the site loads. No private framework, paid API or GPU is used.
+Copy the static files to any host. To retrain on fresh listings, attach a new `train.csv` and run the notebook, which takes about a minute on Kaggle and writes the model file the site loads. No private framework, paid API or GPU is used.
 
 **Credits.** Listing data: PetFinder.my Adoption Prediction, used under the competition rules. No rows are redistributed; the site carries tree weights and summary statistics only. Shelter data: City of Austin, public domain. Fonts: Gabarito and Atkinson Hyperlegible Next, SIL OFL. Code: MIT. This text: CC BY 4.0. Built with help from Claude, an AI coding assistant.

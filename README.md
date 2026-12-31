@@ -16,7 +16,7 @@ An entry for the Kaggle hackathon [PetFinder.my: AI Fur Good](https://www.kaggle
 - **When an animal goes home**, its unused food days move to the next longest wait.
 - **PetFinder.my staff** would see who runs out first, control the sponsor match, and review gifts held for a check.
 
-The site is static. The model is an 87 KB file that runs in the visitor's browser, so there is no server, API key or inference cost. A rescuer's list stays in their browser.
+The site is static. The model is a 105 KB file that runs in the visitor's browser, so there is no server, API key or inference cost. A rescuer's list stays in their browser.
 
 ## How well it works
 
@@ -25,12 +25,12 @@ Tested on real PetFinder.my rescuers, five folds, with no rescuer in both traini
 | Method | AUC, waits over 30 days | Error in 90-day food bill, 507 rescuers |
 |---|---|---|
 | Assume everyone stays | – | 109.3% |
-| Average waiting curve | 0.500 | 35.2% |
-| Table by species and age | 0.597 | 32.8% |
-| Linear model | 0.671 | 30.4% |
-| **Boosted trees (this site)** | **0.688** | **28.7%** |
+| Average waiting curve | 0.500 | 35.1% |
+| Table by species and age | 0.600 | 32.6% |
+| Linear model | 0.670 | 30.1% |
+| **Boosted trees (this site)** | **0.688** | **28.4%** |
 
-Run-out dates were tested on Austin shelter records. For rescuers whose animals are alike, 70% landed within seven days (average curve: 61%). For a mixed group the model does no better than the average curve. More results, error analysis and limits are in the [notebook](notebook/long-wait-fund.ipynb) and the [writeup](submission/writeup.md).
+Run-out dates were tested on Austin shelter records. For rescuers whose animals are alike, 70% landed within seven days (average curve: 61%). For a mixed group the model does no better than the average curve. These are the results of the Kaggle run that produced the model on the site; other package versions move them by a few tenths of a point. More results, error analysis and limits are in the [notebook](notebook/long-wait-fund.ipynb) and the [writeup](submission/writeup.md).
 
 ## Run it
 
