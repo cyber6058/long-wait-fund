@@ -1,0 +1,155 @@
+1
+00:00:00,600 --> 00:00:04,697
+Many pet rescuers in Malaysia pay for food out of their own pocket.
+
+2
+00:00:04,897 --> 00:00:08,669
+When that money runs out, their animals are still waiting for homes.
+
+3
+00:00:09,119 --> 00:00:12,374
+The Long Wait Fund forecasts the day the money ends.
+
+4
+00:00:12,574 --> 00:00:15,990
+Then donors feed the animals who will still be waiting after it.
+
+5
+00:00:16,840 --> 00:00:17,948
+Three steps.
+
+6
+00:00:18,148 --> 00:00:20,044
+A rescuer lists their animals.
+
+7
+00:00:20,244 --> 00:00:21,839
+A donor fills bowls.
+
+8
+00:00:22,039 --> 00:00:25,448
+When one goes home, its unused food moves to the next.
+
+9
+00:00:27,498 --> 00:00:30,151
+Here is a made-up rescuer with twelve dogs.
+
+10
+00:00:30,351 --> 00:00:33,598
+Each row is a dog. Each bowl is two days of food.
+
+11
+00:00:33,798 --> 00:00:37,309
+Blue is paid by the rescuer. White is not paid yet.
+
+12
+00:00:37,509 --> 00:00:41,098
+Bowls shrink as a dog is more likely to have found a home.
+
+13
+00:00:43,048 --> 00:00:46,561
+I choose RM 60, and a made-up sponsor doubles it.
+
+14
+00:00:46,761 --> 00:00:50,841
+The yellow bowls show who gets fed, starting on the day the money ends.
+
+15
+00:00:51,041 --> 00:00:52,900
+The longest wait comes first.
+
+16
+00:00:55,950 --> 00:00:58,606
+Payment is simulated, so no money moves.
+
+17
+00:00:58,806 --> 00:01:02,481
+The receipt names each dog, and the days my gift pays for.
+
+18
+00:01:05,831 --> 00:01:07,617
+Now Hitam is adopted.
+
+19
+00:01:07,817 --> 00:01:12,089
+Its unused days go to the next dogs in line, so no gift gets stuck.
+
+20
+00:01:14,839 --> 00:01:19,596
+If a bot sends a burst of tiny gifts, most are held before any food is paid.
+
+21
+00:01:22,446 --> 00:01:24,539
+Rescuers can type in any animal.
+
+22
+00:01:24,739 --> 00:01:28,910
+This is Lucky, nine years old, and 120 days in care.
+
+23
+00:01:29,110 --> 00:01:32,344
+The forecast is worked out on the spot, in the browser.
+
+24
+00:01:34,894 --> 00:01:37,133
+With a whole list and the cash in hand,
+
+25
+00:01:37,133 --> 00:01:40,517
+they get a date, a likely range, and a message to share.
+
+26
+00:01:44,267 --> 00:01:45,274
+Does it work?
+
+27
+00:01:45,474 --> 00:01:49,376
+We trained on 15,000 past PetFinder.my listings,
+
+28
+00:01:49,376 --> 00:01:54,166
+and tested on 507 real rescuers the model had never seen.
+
+29
+00:01:54,366 --> 00:01:59,550
+Assume every animal stays, and the food bill is off by 109%.
+
+30
+00:01:59,750 --> 00:02:03,870
+A simple average is off by 35%. Our model, 28%.
+
+31
+00:02:06,220 --> 00:02:07,401
+It has limits.
+
+32
+00:02:07,601 --> 00:02:11,537
+For a mixed group, a simple average predicts the date just as well.
+
+33
+00:02:11,737 --> 00:02:14,045
+Our model helps when the animals are alike.
+
+34
+00:02:15,995 --> 00:02:19,644
+Donors pay for the food, and a pet food brand could match them.
+
+35
+00:02:19,844 --> 00:02:22,547
+An optional 5% helps run the site.
+
+36
+00:02:24,897 --> 00:02:29,599
+The model runs in the visitor's browser, so forecasts cost nothing to serve.
+
+37
+00:02:29,799 --> 00:02:36,021
+We estimate RM 240 raised per 1,000 visitors, and RM 10 in bank fees.
+
+38
+00:02:38,571 --> 00:02:39,954
+The Long Wait Fund.
+
+39
+00:02:40,154 --> 00:02:43,379
+Know the day the money ends. Feed the ones still waiting.

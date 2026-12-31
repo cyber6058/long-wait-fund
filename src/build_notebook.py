@@ -81,11 +81,13 @@ CI = {n: boot_rescuers(b0, BP[n]) for n in ["average curve", "species and age ta
 OUT["pf_bills"] = bills.round(1).reset_index().rename(columns={"index": "method"}).to_dict("records"); OUT["pf_bill_ci"] = CI; OUT["pf_rescuers"] = len(b0)
 """)
 md("""
-## 5. Rescuers differ. Two numbers from them help
+## 5. Rescuers differ. Do two numbers from them help?
 Some rescuers rehome twice as fast as others with similar animals. The form asks *how many do you usually care for* and *how many left in the last 90 days*. One multiplier corrects the pace: (prior + exits seen) / (prior + exits expected), limited to between 0.2 and 5.
 
-Test: for each rescuer with ten or more listings, a random half is their track record and the other half is forecast. Likely litter mates (same rescuer, species and age) always stay on the same side; without that rule the gain looked twice as big. The prior is chosen on half of the rescuers and scored on the other half.
+Test: for each rescuer with ten or more listings, a random half is their track record and the other half is forecast. Likely litter mates (same rescuer, species and age) always stay on the same side; without that rule the gain looked much bigger. The prior is chosen on half of the rescuers and scored on the other half.
 We also try the model trained **only on Austin**, as a stand-in for a country with no data of its own.
+
+**Reading it honestly:** the error drops, but the 95% interval printed below can include zero, so the gain may be chance. The two boxes on the form are optional.
 """)
 code("""
 ep, source = load_austin(); ep = check(ep, AUSTIN); full = ep[ep.days > LANDMARK].reset_index(drop=True)
@@ -207,7 +209,7 @@ json.dump(OUT, open("metrics.json", "w"), indent=1, default=float); print(f"done
 """)
 md("""
 ## 12. Limits
-- The listings are historical. Adoption pace today may differ; the two pace numbers are the correction.
+- The listings are historical. Adoption pace today may differ; the two pace numbers are meant as a correction, but section 5 cannot show that they work.
 - Actual bills are computed from bands, so an adoption at day 35 and one at day 85 count the same. All methods share this error.
 - The track-record test has no dates: past and future halves come from the same period.
 - Run-out dates are tested on one US shelter with pretend rescuers, not in Malaysia.

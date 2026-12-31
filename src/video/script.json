@@ -1,0 +1,17 @@
+{"voice": "af_heart", "speed": 1.0, "scenes": [
+ {"id": "problem", "say": ["Many pet rescuers in Malaysia pay for food out of their own pocket.", "When that money runs out, their animals are still waiting for homes."]},
+ {"id": "answer", "say": ["The Long Wait Fund forecasts the day the money ends.", "Then donors feed the animals who will still be waiting after it."]},
+ {"id": "steps", "say": ["Three steps.", "A rescuer lists their animals.", "A donor fills bowls.", "When one goes home, its unused food moves to the next."]},
+ {"id": "bowls", "say": ["Here is a made-up rescuer with twelve dogs.", "Each row is a dog. Each bowl is two days of food.", "Blue is paid by the rescuer. White is not paid yet.", "Bowls shrink as a dog is more likely to have found a home."]},
+ {"id": "give", "say": ["I choose sixty ringgit, and a made-up sponsor doubles it.", "The yellow bowls show who gets fed, starting on the day the money ends.", "The longest wait comes first."]},
+ {"id": "pay", "say": ["Payment is simulated, so no money moves.", "The receipt names each dog, and the days my gift pays for."]},
+ {"id": "home", "say": ["Now Hitam is adopted.", "Its unused days go to the next dogs in line, so no gift gets stuck."]},
+ {"id": "bot", "say": ["If a bot sends a burst of tiny gifts, most are held before any food is paid."]},
+ {"id": "add", "say": ["Rescuers can type in any animal.", "This is Lucky, nine years old, and one hundred and twenty days in care.", "The forecast is worked out on the spot, in the browser."]},
+ {"id": "list", "say": ["With a whole list and the cash in hand, they get a date, a likely range, and a message to share."]},
+ {"id": "proof", "say": ["Does it work?", "We trained on fifteen thousand past PetFinder listings, and tested on five hundred and seven real rescuers the model had never seen.", "Assume every animal stays, and the food bill is off by one hundred and nine percent.", "A simple average is off by thirty-five. Our model, twenty-eight."]},
+ {"id": "limits", "say": ["It has limits.", "For a mixed group, a simple average predicts the date just as well.", "Our model helps when the animals are alike."]},
+ {"id": "money", "say": ["Donors pay for the food, and a pet food brand could match them.", "An optional five percent helps run the site."]},
+ {"id": "cost", "say": ["The model runs in the visitor's browser, so forecasts cost nothing to serve.", "We estimate two hundred and forty ringgit raised per thousand visitors, and ten ringgit in bank fees."]},
+ {"id": "close", "say": ["The Long Wait Fund.", "Know the day the money ends. Feed the ones still waiting."]}
+]}

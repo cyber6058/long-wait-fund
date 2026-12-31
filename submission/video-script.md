@@ -1,24 +1,24 @@
-# Demo video: script and recording plan (2:40, limit 3:00)
+# Demo video: script as recorded (2:46, limit 3:00)
 
-Screen recording of the live site at 1280 x 720 or larger, cursor visible, plain cuts. English narration with captions. No music needed.
-Reset first: **For PetFinder.my → Reset the demo**. Dates on screen follow the recording day, so read the date you see.
+Video: https://youtu.be/S1hZaB_oQaE. Captions and thumbnail are in `submission/video/`. Recorded from the public site on 31 December 2026, so dates on screen count from that day.
+Voice: synthetic, Kokoro-82M `af_heart` (Apache 2.0). A strip below the picture says throughout that animals, payments and sponsor are made up, and a red label marks simulated steps and estimates.
 
 | Time | On screen | Narration |
 |---|---|---|
-| 0:00 | Give page, top | Most rescuers in Malaysia pay for food out of their own pocket. When they ask for help, nobody knows how much is needed, or by when. |
-| 0:12 | Slow scroll to the sentence and the red line | The Long Wait Fund tells you. It forecasts how long each animal will wait for a home, and from that, the day the food money runs out. |
-| 0:24 | Pointer along one row of bowls | Each row is an animal. Each bowl is two days of food. Blue is paid by the rescuer. White is not paid yet. Bowls shrink as the animal is more likely to have found a home. |
-| 0:40 | Click 10, 30, 60; yellow bowls change | I choose thirty ringgit. A made-up sponsor doubles it. I can see which animals it feeds, and from which day. The longest wait comes first. |
-| 0:54 | Give → Simulate payment → receipt | Payment is simulated here. No card details are asked for. |
-| 1:02 | For PetFinder.my → Mark as went home (first animal) | Now one of them is adopted. Its unused food moves to the next longest wait, so nothing is wasted. |
-| 1:14 | For rescuers: type a new animal: Lucky, dog, 9 years, 120 days, 2 photos → Add | A rescuer can type in any animal. This is a new one the model has never seen. |
-| 1:30 | Try an example list; set cash 400, usually 16, left 12 | Or load a whole list. Two optional numbers adjust the forecast to their own pace. |
-| 1:44 | Point at date, range, message to share | They get a date, a likely range, and a message to post. |
-| 1:52 | How well it works, first table | We trained on fifteen thousand past PetFinder.my listings and tested on 507 real rescuers the model had never seen. Assuming everyone stays is off by 109 percent. An average curve, 35. This model, 28. |
-| 2:10 | Second table | For groups of mixed animals, a simple average is just as good at the date. The model helps when a rescuer's animals are alike. |
-| 2:20 | For PetFinder.my → Try a bot attack | Bursts of tiny gifts are held before any food is paid. |
-| 2:28 | Cost calculator | The model runs in the visitor's browser, so inference costs nothing. We estimate 240 ringgit raised per thousand visitors, with ten ringgit in bank fees. |
-| 2:38 | Back to the bowls | Know the day the money ends. Feed the ones still waiting after it. |
+| 0:00 | Animated card: blue bowls, then the red line | Many pet rescuers in Malaysia pay for food out of their own pocket. When that money runs out, their animals are still waiting for homes. |
+| 0:09 | Same card: name, promise, yellow bowls | The Long Wait Fund forecasts the day the money ends. Then donors feed the animals who will still be waiting after it. |
+| 0:16 | Same card: three steps | Three steps. A rescuer lists their animals. A donor fills bowls. When one goes home, its unused food moves to the next. |
+| 0:26 | Give page, live site | Here is a made-up rescuer with twelve dogs. Each row is a dog. Each bowl is two days of food. Blue is paid by the rescuer. White is not paid yet. Bowls shrink as a dog is more likely to have found a home. |
+| 0:42 | Give page: choose RM 60 | I choose sixty ringgit, and a made-up sponsor doubles it. The yellow bowls show who gets fed, starting on the day the money ends. The longest wait comes first. |
+| 0:54 | Simulated payment and receipt | Payment is simulated, so no money moves. The receipt names each dog, and the days my gift pays for. |
+| 1:04 | For PetFinder.my: Mark as went home | Now Hitam is adopted. Its unused days go to the next dogs in line, so no gift gets stuck. |
+| 1:14 | Try a bot attack | If a bot sends a burst of tiny gifts, most are held before any food is paid. |
+| 1:21 | For rescuers: type in Lucky | Rescuers can type in any animal. This is Lucky, nine years old, and one hundred and twenty days in care. The forecast is worked out on the spot, in the browser. |
+| 1:34 | Example list, date, range, message | With a whole list and the cash in hand, they get a date, a likely range, and a message to share. |
+| 1:43 | How well it works: food bill table | Does it work? We trained on fifteen thousand past PetFinder listings, and tested on five hundred and seven real rescuers the model had never seen. Assume every animal stays, and the food bill is off by one hundred and nine percent. A simple average is off by thirty-five. Our model, twenty-eight. |
+| 2:05 | How well it works: date table | It has limits. For a mixed group, a simple average predicts the date just as well. Our model helps when the animals are alike. |
+| 2:15 | Card: who pays, and for what | Donors pay for the food, and a pet food brand could match them. An optional five percent helps run the site. |
+| 2:23 | Cost calculator | The model runs in the visitor's browser, so forecasts cost nothing to serve. We estimate two hundred and forty ringgit raised per thousand visitors, and ten ringgit in bank fees. |
+| 2:37 | Closing card | The Long Wait Fund. Know the day the money ends. Feed the ones still waiting. |
 
-**Checks before upload:** under 3:00; "simulated" and "made-up" are visible; no browser bookmarks, account names or notifications in frame; every number matches the site.
-**Load:** the recording needs only a screen recorder. No rendering or transcoding is planned.
+**To make it again:** `pip install kokoro-onnx soundfile imageio-ffmpeg`, put `kokoro.onnx` and `voices.bin` (kokoro-onnx release model-files-v1.0) in `build/tts/`, then run `src/video/voice.py`, `node src/video/record.mjs`, `src/video/compose.py` and `node src/video/thumb.mjs`.

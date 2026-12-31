@@ -3,7 +3,7 @@
 **Know the day a rescuer's food money ends. Feed the animals still waiting after it.**
 算出救援者的飼料錢哪一天用完，讓捐款先餵那天之後還在等家的動物。
 
-**Try it: https://cyber6058.github.io/long-wait-fund/**
+**Try it: https://cyber6058.github.io/long-wait-fund/** · **[Watch the demo (2:46)](https://youtu.be/S1hZaB_oQaE)**
 
 ![Bowls paid by the rescuer, by gifts, and not yet paid](submission/media/cover.png)
 
@@ -56,7 +56,8 @@ On Kaggle, import the notebook, attach the competition data, and either attach `
 | `src/` | Data adapters, model, evaluation, notebook builder, screenshot script |
 | `tests/` | Tests. The files in `petfinder_fixture/` and `fixtures.json` are randomly generated, not real listings |
 | `notebook/` | The executed notebook |
-| `submission/` | Writeup, cost table, video script, images |
+| `submission/` | Writeup, cost table, images, video script and captions. The video itself is on YouTube |
+| `src/video/` | Scripts that made the demo video: narration, screen recording, captions |
 | `data/` | Austin shelter data and data notes |
 
 ## Data and licences
@@ -64,5 +65,7 @@ On Kaggle, import the notebook, attach the competition data, and either attach `
 - **Code:** [MIT](LICENSE). **Text and images:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Fonts:** Gabarito and Atkinson Hyperlegible Next, SIL OFL 1.1, licences in `site/fonts/`.
 - **PetFinder.my listings:** used under the competition rules and **not redistributed**. `site/model.json` holds tree weights and summary statistics only, `site/metrics.json` holds summary results only, and neither contains a listing.
 - **Austin Animal Center records:** public domain, credit to Austin Animal Services, City of Austin. Details in [data/README.md](data/README.md).
+
+- **Video narration:** a synthetic voice, `af_heart` from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), run offline with [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT). No real person is speaking.
 
 Built with help from Claude, an AI coding assistant.

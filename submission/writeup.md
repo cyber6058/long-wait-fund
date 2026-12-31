@@ -4,7 +4,7 @@
 
 ## The problem
 
-Most rescuers on PetFinder.my pay for food out of their own pockets. When they ask for help, the appeal is a photo and a "Donate" button. It does not say how much is needed, by when, or for whom. The rescuer often cannot say either, because the bill depends on who gets adopted next week.
+Many rescuers on PetFinder.my pay for food out of their own pockets. When they ask for help, the appeal is a photo and a "Donate" button. It does not say how much is needed, by when, or for whom. The rescuer often cannot say either, because the bill depends on who gets adopted next week.
 
 ## What it is
 
@@ -19,7 +19,7 @@ Gifts pay for the days after that date. The longest expected wait is fed first.
 3. **When an animal goes home**, its unused days move to the next longest wait. No gift is stuck on an animal that no longer needs it.
 4. **PetFinder.my** sees every rescuer in order of who runs out first, controls the sponsor match, and reviews gifts on hold.
 
-Everything can be tried with new inputs at [cyber6058.github.io/long-wait-fund](https://cyber6058.github.io/long-wait-fund/) ([code](https://github.com/cyber6058/long-wait-fund), [notebook](https://www.kaggle.com/code/cyber6058/the-long-wait-fund)). This is a contest entry, not an official PetFinder.my service. All animals in the demo are invented, and their portraits are drawn from their listing fields.
+Everything can be tried with new inputs at [cyber6058.github.io/long-wait-fund](https://cyber6058.github.io/long-wait-fund/) ([2:46 video](https://youtu.be/S1hZaB_oQaE), [code](https://github.com/cyber6058/long-wait-fund), [notebook](https://www.kaggle.com/code/cyber6058/the-long-wait-fund)). This is a contest entry, not an official PetFinder.my service. All animals in the demo are invented, and their portraits are drawn from their listing fields.
 
 ## Who pays, and how money moves
 
